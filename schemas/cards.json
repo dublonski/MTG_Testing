@@ -1,0 +1,92 @@
+[
+  {
+    "name": "card_name",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Name as written on MTGO"
+  },
+  {
+    "name": "found_on_scryfall",
+    "type": "BOOLEAN",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "scryfall_name",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "oracle_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "mana_cost",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "cmc",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "type_line",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "oracle_text",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "colors",
+    "type": "STRING",
+    "mode": "REPEATED",
+    "description": ""
+  },
+  {
+    "name": "color_identity",
+    "type": "STRING",
+    "mode": "REPEATED",
+    "description": ""
+  },
+  {
+    "name": "is_land",
+    "type": "BOOLEAN",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "pauper_legality",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "released_at",
+    "type": "DATE",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "scryfall_uri",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "image_uri",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  }
+]

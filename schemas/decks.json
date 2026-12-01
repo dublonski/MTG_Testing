@@ -1,0 +1,98 @@
+[
+  {
+    "name": "deck_id",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": ""
+  },
+  {
+    "name": "event_id",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": ""
+  },
+  {
+    "name": "event_date",
+    "type": "DATE",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "event_type",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "player",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "login_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "wins",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Match wins (challenges include top-8 matches; leagues are 5-0 only)"
+  },
+  {
+    "name": "losses",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "final_rank",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "points",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "omw_pct",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "gw_pct",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "archetype",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Rule-based label from pauper_meta/archetypes.py"
+  },
+  {
+    "name": "colors",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "WUBRG colors of nonland mainboard cards, e.g. UB"
+  },
+  {
+    "name": "mainboard_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "sideboard_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+  }
+]
