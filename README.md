@@ -61,7 +61,9 @@ events. Requests to mtgo.com are rate-limited to one per second. Each load repla
 | `v_top8_matchups` | Archetype vs archetype results in top-8 brackets |
 
 View definitions live in `sql/views/` and are recreated on every load. Example
-queries are in `sql/queries/`.
+queries are in `sql/queries/`, and the queries behind the charts (meta share, Challenge
+win rate, top-8 appearances) are in `sql/charts/`. To chart one in BigQuery Studio, run it
+and open the **Chart** tab in the query results.
 
 ### Caveats
 
