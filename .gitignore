@@ -1,0 +1,13 @@
+# Downloaded pages and generated load files
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Credentials: never commit these
+*.json.key
+*credentials*.json
+service-account*.json
+.env

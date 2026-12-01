@@ -1,0 +1,50 @@
+[
+  {
+    "name": "deck_id",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": ""
+  },
+  {
+    "name": "event_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "event_date",
+    "type": "DATE",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "board",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "main or side"
+  },
+  {
+    "name": "card_name",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "qty",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "mtgo_color",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "mtgo_card_type",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  }
+]

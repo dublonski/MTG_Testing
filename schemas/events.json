@@ -1,0 +1,62 @@
+[
+  {
+    "name": "event_id",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "MTGO event id (challenges) or playeventid_date (leagues)"
+  },
+  {
+    "name": "event_name",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "event_type",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "challenge, league, showcase, qualifier, ..."
+  },
+  {
+    "name": "event_date",
+    "type": "DATE",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "start_time",
+    "type": "DATETIME",
+    "mode": "NULLABLE",
+    "description": "MTGO-published start time"
+  },
+  {
+    "name": "player_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "decklist_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "complete_field",
+    "type": "BOOLEAN",
+    "mode": "NULLABLE",
+    "description": "True when every player's deck was published (needed for unbiased win rates)"
+  },
+  {
+    "name": "url",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": ""
+  },
+  {
+    "name": "loaded_at",
+    "type": "DATETIME",
+    "mode": "NULLABLE",
+    "description": ""
+  }
+]
