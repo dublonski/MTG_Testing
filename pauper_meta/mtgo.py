@@ -16,7 +16,7 @@ from pathlib import Path
 
 BASE = "https://www.mtgo.com"
 USER_AGENT = "pauper-meta-loader/0.1 (personal research project)"
-REQUEST_DELAY_SECONDS = 1.0
+REQUEST_DELAY_SECONDS = 3.0
 
 EVENT_LINK_RE = re.compile(r'href="(/decklist/pauper-[a-z0-9-]+)"')
 DATA_RE = re.compile(r"window\.MTGO\.decklists\.data\s*=\s*(\{.*?\});\s*\n", re.S)
@@ -57,7 +57,7 @@ def list_event_paths(year: int, month: int) -> list[str]:
         paths = sorted(set(EVENT_LINK_RE.findall(html)))
         if paths or not is_past:
             return paths
-        time.sleep(10 * (attempt + 1))
+        time.sleep(60 * (attempt + 1))  # empty pages usually mean we are being throttled
     raise ValueError(f"No events listed for {year}-{month:02d} after retries")
 
 

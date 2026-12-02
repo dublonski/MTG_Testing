@@ -32,7 +32,7 @@ python3 -m pauper_meta load --dry-run          # write NDJSON to data/out/ witho
 ```
 
 Downloaded pages are cached in `data/raw/` (gitignored), so a refresh only fetches new
-events. Requests to mtgo.com are rate-limited to one per second. Each load replaces the tables.
+events. Requests to mtgo.com are spaced 3 seconds apart; the site throttles faster clients by serving empty pages. Each load replaces the tables.
 
 > **BigQuery sandbox:** the project has no billing account, so tables expire 60 days
 > after they're loaded. Re-running the loader recreates them. Tables are clustered,
